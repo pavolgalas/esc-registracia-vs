@@ -228,7 +228,7 @@ ODKAZY = [
     ("Všeobecné špecifikácie ESC (PDF)", "https://ec.europa.eu/assets/eac/erasmus-plus/student-card/esc-general-specs-05122025.pdf", "Čo je ESC, registrácia, vydávanie a správa kariet."),
     ("Technické špecifikácie ESC (PDF)", "https://ec.europa.eu/assets/eac/erasmus-plus/student-card/esc-technical-specs-05122025.pdf", "API, import CSV, ESI, ESCN, QR kód, sandbox."),
     ("Grafický manuál ESC loga (PDF)", "https://ec.europa.eu/assets/eac/erasmus-plus/student-card/esc-graphic-charter_v4-apr26.pdf", "Ako umiestniť ESC logo na existujúci preukaz."),
-    ("Helpdesk ESC", "https://esci-sd.atlassian.net/servicedesk/customer/portals", "Technické otázky a problémy s registráciou."),
+    ("Helpdesk ESC", "https://esci-sd.atlassian.net/servicedesk/customer/portal/8", "Otázky k registrácii a práci v ESC Routri môžete adresovať priamo tímu ESC Európskej komisie."),
 ]
 
 OTAZKY = [
@@ -242,4 +242,7 @@ OTAZKY = [
     ("Čo ak sa účet dlho nepoužíva?", "Účet, ku ktorému nebola 12 mesiacov priradená žiadna karta, sa odstráni. Registráciu načasujte tak, aby na ňu nadviazalo vydávanie preukazov."),
 ]
 
-KONTAKT = "Kontakt: pavol.galas@saaic.sk · národná agentúra SAAIC, Digital Contact Point pre program Erasmus+."
+KONTAKT = (
+    "Kontakt: pavol.galas@saaic.sk · národná agentúra SAAIC, Digital Contact Point pre program Erasmus+. "
+    "Otázky k ESC Routru: [helpdesk ESC](https://esci-sd.atlassian.net/servicedesk/customer/portal/8) Európskej komisie."
+)
