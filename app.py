@@ -205,9 +205,9 @@ def zobraz_navod():
 def zobraz_kam_s_otazkami():
     with st.container(border=True):
         st.markdown("#### Kam s otázkami")
+        st.markdown(obsah.KAM_S_OTAZKAMI_NA)
         st.markdown(obsah.KAM_S_OTAZKAMI)
         st.link_button("Otvoriť helpdesk ESC", obsah.HELPDESK_URL, type="primary")
-        st.caption(obsah.KAM_S_OTAZKAMI_NA)
 
 
 # ---------- prihlásenie ----------

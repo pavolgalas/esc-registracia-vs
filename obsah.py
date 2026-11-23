@@ -244,17 +244,15 @@ OTAZKY = [
 
 HELPDESK_URL = "https://esci-sd.atlassian.net/servicedesk/customer/portal/8"
 
-KAM_S_OTAZKAMI = (
-    "**Praktické a technické otázky** k registrácii a práci v ESC Routri adresujte priamo **helpdesku ESC** "
-    "Európskej komisie. Tím ESC Router spravuje, preto má na takéto otázky odpovede."
-)
 KAM_S_OTAZKAMI_NA = (
-    "Otázky k smernici č. 48/2026 a k situácii vašej školy, napr. k predošlej registrácii, "
-    "adresujte národnej agentúre: pavol.galas@saaic.sk."
+    "So **všeobecnými otázkami** k ESC a k registrácii sa môžete obrátiť na národnú agentúru: pavol.galas@saaic.sk."
+)
+KAM_S_OTAZKAMI = (
+    "Ak máte **špecifickejšie, praktické alebo technické otázky**, najrýchlejšie bude obrátiť sa priamo "
+    "na **helpdesk ESC** Európskej komisie."
 )
 
 KONTAKT = (
-    f"Praktické a technické otázky k ESC Routru: [helpdesk ESC]({HELPDESK_URL}) Európskej komisie. "
-    "Otázky k smernici a situácii vašej školy: pavol.galas@saaic.sk · národná agentúra SAAIC, "
-    "Digital Contact Point pre program Erasmus+."
+    "Všeobecné otázky: pavol.galas@saaic.sk · národná agentúra SAAIC, Digital Contact Point pre program Erasmus+. "
+    f"Špecifickejšie, praktické alebo technické otázky: [helpdesk ESC]({HELPDESK_URL}) Európskej komisie."
 )
