@@ -242,7 +242,19 @@ OTAZKY = [
     ("Čo ak sa účet dlho nepoužíva?", "Účet, ku ktorému nebola 12 mesiacov priradená žiadna karta, sa odstráni. Registráciu načasujte tak, aby na ňu nadviazalo vydávanie preukazov."),
 ]
 
+HELPDESK_URL = "https://esci-sd.atlassian.net/servicedesk/customer/portal/8"
+
+KAM_S_OTAZKAMI = (
+    "**Praktické a technické otázky** k registrácii a práci v ESC Routri adresujte priamo **helpdesku ESC** "
+    "Európskej komisie. Tím ESC Router spravuje, preto má na takéto otázky odpovede."
+)
+KAM_S_OTAZKAMI_NA = (
+    "Otázky k smernici č. 48/2026 a k situácii vašej školy, napr. k predošlej registrácii, "
+    "adresujte národnej agentúre: pavol.galas@saaic.sk."
+)
+
 KONTAKT = (
-    "Kontakt: pavol.galas@saaic.sk · národná agentúra SAAIC, Digital Contact Point pre program Erasmus+. "
-    "Otázky k ESC Routru: [helpdesk ESC](https://esci-sd.atlassian.net/servicedesk/customer/portal/8) Európskej komisie."
+    f"Praktické a technické otázky k ESC Routru: [helpdesk ESC]({HELPDESK_URL}) Európskej komisie. "
+    "Otázky k smernici a situácii vašej školy: pavol.galas@saaic.sk · národná agentúra SAAIC, "
+    "Digital Contact Point pre program Erasmus+."
 )

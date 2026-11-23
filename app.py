@@ -202,6 +202,14 @@ def zobraz_navod():
     st.caption(f"Návod aktualizovaný {obsah.AKTUALIZOVANE}. {obsah.KONTAKT}")
 
 
+def zobraz_kam_s_otazkami():
+    with st.container(border=True):
+        st.markdown("#### Kam s otázkami")
+        st.markdown(obsah.KAM_S_OTAZKAMI)
+        st.link_button("Otvoriť helpdesk ESC", obsah.HELPDESK_URL, type="primary")
+        st.caption(obsah.KAM_S_OTAZKAMI_NA)
+
+
 # ---------- prihlásenie ----------
 
 def prihlasenie_skoly():
@@ -291,6 +299,7 @@ def pohlad_skoly(skola_id: str):
     st.progress(hotove / len(KROK_IDS), text=popis_stavu)
     if stav["aktualizovane"]:
         st.caption(f"Stav naposledy uložený {stav['aktualizovane']}.")
+    zobraz_kam_s_otazkami()
 
     karty = st.tabs(["Postup a stav registrácie", "Po registrácii", "Dokumenty a webinár", "Časté otázky"])
     with karty[0]:
@@ -501,6 +510,7 @@ def main():
         return
 
     st.write(obsah.UVOD)
+    zobraz_kam_s_otazkami()
     prihlasenie_spravcu()
     prihlasenie_skoly()
     st.divider()
