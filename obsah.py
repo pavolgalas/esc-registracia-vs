@@ -47,7 +47,8 @@ Podmienky ESC hovoria o „zákonnom alebo oprávnenom zástupcovi“ a spôsob 
 Ak poverenie nevyplýva priamo z interných predpisov školy, odporúčame ho mať písomne (stačí e-mailom),
 pretože prevádzkovateľ Routra si môže oprávnenie overiť.
 
-Pri prvej registrácii prijíma právne dokumenty len tento jeden používateľ. Ďalších kolegov pridá až po aktivácii účtu.
+Pri prvej registrácii prijíma právne dokumenty len tento jeden používateľ. Ďalších kolegov môže pridať až po aktivácii účtu,
+ich počet však nie je obmedzený. Aj oni potom budú mať prístup k profilu školy v ESC Routri.
 """,
     },
     {
