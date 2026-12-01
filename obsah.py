@@ -14,7 +14,7 @@ UVOD = (
 V_SKRATKE = """
 - Registruje sa **vysoká škola sama**, aj keď bude ESC za ňu vydávať dodávateľ preukazov.
 - Registráciu robí **oprávnený zástupca** – zamestnanec, ktorého škola poverí konať v jej mene. Nemusí to byť štatutár.
-- Potrebujete **PIC kód** školy a osobný účet **EU Login** alebo **MyAcademicID**. Pôvodný účet školy v systémoch Európskej komisie netreba.
+- Potrebujete **PIC kód** školy a osobný účet **EU Login** alebo **MyAcademicID**. Pôvodný účet, ktorým bola škola zaregistrovaná v systémoch Európskej komisie, nie je potrebný.
 - Registráciu overuje helpdesk ESC. Ďalších používateľov a dodávateľa pridáte až po aktivácii účtu.
 """
 
