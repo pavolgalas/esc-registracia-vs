@@ -175,8 +175,10 @@ def _karta_o_esc():
     st.caption(f"{obsah.VIDEO_ESC_POPIS} Ak sa video nezobrazí, [pozrite si ho na audiovizuálnom portáli Európskej komisie]({obsah.VIDEO_ESC_ODKAZ}).")
     st.subheader("Odkiaľ ESC pochádza")
     st.markdown(obsah.O_ESC_POVOD)
+    st.subheader("Dokumenty a odkazy")
     for nazov, url, popis in obsah.O_ESC_ZDROJE:
         st.markdown(f"[{nazov}]({url})  \n{popis}")
+    st.caption(obsah.O_ESC_ZDROJE_POZNAMKA)
 
 
 def _karta_postup():
@@ -203,6 +205,7 @@ def _karta_dokumenty():
     st.subheader("Webinár Európskej komisie")
     st.markdown(obsah.WEBINAR)
     st.subheader("Dokumenty a odkazy")
+    st.caption(obsah.ODKAZY_POZNAMKA)
     for nazov, url, popis in obsah.ODKAZY:
         st.markdown(f"[{nazov}]({url})  \n{popis}")
 

@@ -28,6 +28,7 @@ VIDEO_POPIS = (
 )
 
 # ---------- Čo je ESC (zdroje: portál Erasmus+ – stránky About, How it works, Benefits; všeobecné špecifikácie ESC 12/2025) ----------
+# Odkazy: všeobecné o ESC → O_ESC_ZDROJE (karta Čo je ESC); registrácia a vydávanie → ODKAZY (karta Dokumenty a webinár).
 
 O_ESC_UVOD = """
 **ESC nie je nový študentský preukaz.** Tvoria ho technické a vizuálne prvky, ktoré vysoké školy pridávajú
@@ -52,9 +53,6 @@ O_ESC_PRVKY = """
 
 Po naskenovaní QR kódu bežným smartfónom sa zobrazí stránka ESC Routra s informáciou, či je karta platná.
 Zobrazí sa pritom len číslo karty (ESCN). ESC Router uchováva len minimálne nevyhnutné údaje.
-
-Predošlá verzia ESC mala QR kód a hologram. Do 31. 12. 2027 sa môžu vydávať preukazy s ktoroukoľvek z oboch verzií.
-**Preukazy vydané od 1. 1. 2028 musia mať logo ESC.** Preukazy s hologramom vydané predtým platia do konca svojej platnosti.
 """
 
 O_ESC_PRINOSY = [
@@ -88,11 +86,14 @@ VIDEO_ESC_ODKAZ = "https://audiovisual.ec.europa.eu/en/media/video/I-257725"
 VIDEO_ESC_POPIS = "Benefits of the European Student Card – oficiálne video Európskej komisie s úvodom do ESC."
 
 O_ESC_ZDROJE = [
-    ("O európskom študentskom preukaze", "https://erasmus-plus.ec.europa.eu/european-student-card-initiative/card/about", "Portál Erasmus+ (v angličtine)."),
-    ("Ako ESC funguje", "https://erasmus-plus.ec.europa.eu/european-student-card-initiative/card/how-it-works", "ESC Router, ESCN, ESI, logo a prechodné obdobie (v angličtine)."),
+    ("Video: Benefits of the European Student Card", "https://audiovisual.ec.europa.eu/en/media/video/I-257725", "Oficiálne video Európskej komisie s úvodom do ESC, na audiovizuálnom portáli Komisie."),
+    ("Stránka o ESC na portáli Erasmus+", "https://erasmus-plus.ec.europa.eu/european-student-card-initiative/card", "Všeobecné informácie a novinky (v angličtine)."),
+    ("O európskom študentskom preukaze", "https://erasmus-plus.ec.europa.eu/european-student-card-initiative/card/about", "Ciele a vývoj ESC (v angličtine)."),
+    ("Ako ESC funguje", "https://erasmus-plus.ec.europa.eu/european-student-card-initiative/card/how-it-works", "ESC Router, ESCN, ESI a logo ESC (v angličtine)."),
     ("Prínosy ESC", "https://erasmus-plus.ec.europa.eu/european-student-card-initiative/card/benefits", "Pre študentov, vysoké školy a poskytovateľov služieb (v angličtine)."),
-    ("Všeobecné špecifikácie ESC (PDF)", "https://ec.europa.eu/assets/eac/erasmus-plus/student-card/esc-general-specs-05122025.pdf", "Podrobný opis ESC, registrácie, vydávania a správy kariet."),
 ]
+O_ESC_ZDROJE_POZNAMKA = "Dokumenty k registrácii a vydávaniu ESC (smernica, špecifikácie, grafický manuál, helpdesk) nájdete na karte Dokumenty a webinár."
+ODKAZY_POZNAMKA = "Dokumenty k registrácii a vydávaniu ESC. Všeobecné informácie o ESC nájdete na karte Čo je ESC."
 
 FORMULAR_UVOD = (
     "Pri každom kroku nájdete stručný postup a v časti Podrobnosti viac informácií. "
@@ -277,7 +278,7 @@ QR kód má mať aspoň 15 × 15 mm. Proporcie loga sa nesmú meniť.
 
 **Do Routra:** ESI, ESCN, PIC školy, meno a e-mail držiteľa, dátum platnosti karty, stupeň štúdia a typ karty.
 
-ESI sa na preukaz netlačí. Preukazy vydané od 1. 1. 2028 musia mať nové ESC logo, hologram už nie je potrebný.
+ESI sa na preukaz netlačí.
 """
 
 WEBINAR = """
