@@ -151,12 +151,32 @@ def aktualny_krok(row) -> str:
 
 # ---------- návod ----------
 
-def zobraz_video():
+def zobraz_video(url: str | None = None):
+    url = url or obsah.VIDEO_URL
     if hasattr(st, "iframe"):  # Streamlit 1.67+
-        st.iframe(obsah.VIDEO_URL, height=400)
+        st.iframe(url, height=400)
     else:  # staršie verzie
         import streamlit.components.v1 as components
-        components.iframe(obsah.VIDEO_URL, height=400)
+        components.iframe(url, height=400)
+
+
+def _karta_o_esc():
+    st.subheader("Čo je európsky študentský preukaz (ESC)")
+    st.markdown(obsah.O_ESC_UVOD)
+    st.info(obsah.O_ESC_SLOVENSKO)
+    st.subheader("Z čoho sa ESC skladá")
+    st.markdown(obsah.O_ESC_PRVKY)
+    st.subheader("Čo ESC prináša")
+    for stlpec, (komu, body) in zip(st.columns(len(obsah.O_ESC_PRINOSY)), obsah.O_ESC_PRINOSY):
+        with stlpec:
+            st.markdown(f"**{komu}**\n\n" + "\n".join(f"- {b}" for b in body))
+    st.subheader("Video Európskej komisie")
+    zobraz_video(obsah.VIDEO_ESC_URL)
+    st.caption(f"{obsah.VIDEO_ESC_POPIS} Ak sa video nezobrazí, [pozrite si ho na audiovizuálnom portáli Európskej komisie]({obsah.VIDEO_ESC_ODKAZ}).")
+    st.subheader("Odkiaľ ESC pochádza")
+    st.markdown(obsah.O_ESC_POVOD)
+    for nazov, url, popis in obsah.O_ESC_ZDROJE:
+        st.markdown(f"[{nazov}]({url})  \n{popis}")
 
 
 def _karta_postup():
@@ -194,7 +214,7 @@ def _karta_otazky():
 
 
 def zobraz_navod():
-    karty = [("Postup registrácie", _karta_postup), ("Po registrácii", _karta_po_registracii),
+    karty = [("Postup registrácie", _karta_postup), ("Čo je ESC", _karta_o_esc), ("Po registrácii", _karta_po_registracii),
              ("Dokumenty a webinár", _karta_dokumenty), ("Časté otázky", _karta_otazky)]
     for tab, (_, fn) in zip(st.tabs([n for n, _ in karty]), karty):
         with tab:
@@ -301,14 +321,16 @@ def pohlad_skoly(skola_id: str):
         st.caption(f"Stav naposledy uložený {stav['aktualizovane']}.")
     zobraz_kam_s_otazkami()
 
-    karty = st.tabs(["Postup a stav registrácie", "Po registrácii", "Dokumenty a webinár", "Časté otázky"])
+    karty = st.tabs(["Postup a stav registrácie", "Čo je ESC", "Po registrácii", "Dokumenty a webinár", "Časté otázky"])
     with karty[0]:
         formular_stavu(skola, skola_id, stav, dalsi)
     with karty[1]:
-        _karta_po_registracii()
+        _karta_o_esc()
     with karty[2]:
-        _karta_dokumenty()
+        _karta_po_registracii()
     with karty[3]:
+        _karta_dokumenty()
+    with karty[4]:
         _karta_otazky()
     st.caption(f"Návod aktualizovaný {obsah.AKTUALIZOVANE}. {obsah.KONTAKT}")
 
